@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://unsnu-hash.github.io/torelion-releases/">
-    <img src="./preview-tor.png" alt="Torelion" width="96" height="96" />
+    <img src="https://unsnu-hash.github.io/torelion-releases/icon-192.png" alt="Torelion" width="96" height="96" />
   </a>
 
   <h1>Torelion</h1>
@@ -20,7 +20,8 @@
 - **Download Portal:** [unsnu-hash.github.io/torelion-releases](https://unsnu-hash.github.io/torelion-releases/)
 - **GitHub Releases:** [Releases (Windows x64 NSIS & Android APK)](https://github.com/unsnu-hash/torelion-releases/releases/latest)
 - **Signed Update Manifest:** [`update-manifest.json`](./update-manifest.json)
-- **Signed Bridge Feed (Ed25519):** [`tor-envelope.json`](https://cdn.jsdelivr.net/gh/unsnu-hash/torelion-releases@main/tor-envelope.json) &middot; [`preview-tor.png`](https://cdn.jsdelivr.net/gh/unsnu-hash/torelion-releases@main/preview-tor.png)
+- **Signed Bridge Feed (Ed25519):** [`tor-envelope.json`](https://cdn.jsdelivr.net/gh/unsnu-hash/torelion-releases@main/tor-envelope.json) &middot; [`preview-tor.png` (caBx v2 blob)](https://cdn.jsdelivr.net/gh/unsnu-hash/torelion-releases@main/preview-tor.png)
+- **Signed Blocklist Feed (Ed25519):** [`blocklist-envelope.json`](https://cdn.jsdelivr.net/gh/unsnu-hash/torelion-releases@main/blocklist-envelope.json)
 
 ## Checksum Verification
 
