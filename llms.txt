@@ -1,0 +1,22 @@
+# Torelion
+
+> Standalone Tor client for Windows x64 and Android built on Rust Arti 0.26, lyrebird pluggable transports (obfs4, WebTunnel, Snowflake, meek), and Wintun TUN.
+
+## Official Links
+- Download Portal: https://unsnu-hash.github.io/torelion-releases/
+- GitHub Releases (Latest): https://github.com/unsnu-hash/torelion-releases/releases/latest
+- GitHub Repository (Public Releases): https://github.com/unsnu-hash/torelion-releases
+- Windows x64 Installer (latest): https://github.com/unsnu-hash/torelion-releases/releases/latest/download/torelion-v0.1.1-windows-x64-setup.exe
+- Android APK (latest): https://github.com/unsnu-hash/torelion-releases/releases/latest/download/torelion-v0.1.1-android.apk
+- SHA-256 Checksums: https://github.com/unsnu-hash/torelion-releases/releases/latest/download/SHA256SUMS.txt
+- Signed Update Manifest (Ed25519 envelope): https://github.com/unsnu-hash/torelion-releases/releases/latest/download/update-manifest.json
+- Signed Bridge Envelope (Ed25519): https://cdn.jsdelivr.net/gh/unsnu-hash/torelion-releases@main/tor-envelope.json
+- Signed Bridge Blob (caBx v2 PNG): https://cdn.jsdelivr.net/gh/unsnu-hash/torelion-releases@main/preview-tor.png
+- Signed Blocklist Envelope (Ed25519): https://cdn.jsdelivr.net/gh/unsnu-hash/torelion-releases@main/blocklist-envelope.json
+
+## Technical Summary
+- Core: Rust Arti 0.26 (pure rustls, 3-hop Tor onion routing, no system Tor daemon required)
+- Pluggable Transports: lyrebird (obfs4, WebTunnel, Snowflake, meek) with automatic fallback
+- Tunnel Layer: Wintun Full TUN and WinINET system proxy on Windows x64; hev-socks5-tunnel VpnService on Android
+- Integrity: SHA-256 release verification and Ed25519-signed update, bridge, and blocklist envelopes
+- Privacy: Zero telemetry (no accounts, no analytics, no tracking), unified JSON v1 config backup (Android and Windows)

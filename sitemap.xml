@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://unsnu-hash.github.io/torelion-releases/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://unsnu-hash.github.io/torelion-releases/og-card.png</image:loc>
+      <image:title>Torelion — Standalone Tor Client for Windows x64 and Android</image:title>
+      <image:caption>Rust Arti 0.26, lyrebird (obfs4, WebTunnel, Snowflake, meek), and Wintun TUN.</image:caption>
+    </image:image>
+  </url>
+</urlset>
