@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://unsnu-hash.github.io/torelion-releases/sitemap.xml
